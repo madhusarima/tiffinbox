@@ -6,9 +6,19 @@
   // ---------- Text in English and Telugu ----------
   const T = {
     en: {
+      deliveryDate: "Delivery date", tomorrow: "Tomorrow", morningSlot: "Morning delivery, 6:30–7:30 AM",
+      payment: "Payment", upiSub: "Google Pay, PhonePe, Paytm", walletPay: "TiffinBox wallet", balance: "Balance", lowBalance: "Not enough balance",
+      advanceOnly: "Advance orders are confirmed only after payment.", freeCancel: "Free cancellation until",
+      cancelRule: "Cancel in time and choose: full refund to your TiffinBox wallet, or refund to UPI minus ₹10.",
+      payConfirm: "Pay & confirm", prepTonight: "Seller starts preparing after 8 PM", cancelOrder: "Cancel order",
+      cancelClosed: "Cancellation closed at 8 PM the day before. The seller has started preparing your order.",
+      refundWallet: "Full refund to TiffinBox wallet", refundWalletSub: "Use it on your next order.",
+      refundUpi: "Refund to UPI", refundUpiSub: "A ₹10 cancellation fee is deducted.", confirmCancel: "Confirm cancellation",
+      keepOrder: "Keep my order", cancelled: "Order cancelled", orderAgain: "Order again", refunded: "Refunded",
+      paidConfirmed: "Paid · order confirmed", useWallet: "Use on your next order", demoLate: "Demo: see it after 8 PM", demoEarly: "Demo: back to before 8 PM",
       tagline: "Your kitchen's morning partner",
       getStarted: "Get started", mobile: "Mobile number", sendOtp: "Send OTP", enterOtp: "Enter the 4-digit OTP",
-      verify: "Verify & continue", referral: "Referral code (optional)", welcomeTitle: "Welcome offer", welcomeShort: "first ½ kg batter free", nextDelivery: "Next delivery · tomorrow", orderBy: "Order by 9 PM tonight",
+      verify: "Verify & continue", referral: "Referral code (optional)", welcomeTitle: "Welcome offer", welcomeShort: "first ½ kg batter free", nextDelivery: "Next delivery · tomorrow", orderBy: "Order or cancel by 8 PM tonight",
       welcomeText: "Your first ½ kg batter is free. Valid once per mobile number.",
       fresh: "Fresh", orderNow: "Order now", item: "item", items: "items", seeAll: "See all items", add: "Add",
       available: "Available", preparing: "Ready by", soldout: "Sold out", left: "left",
@@ -37,9 +47,19 @@
       newVisitorNote: "New visitors see the welcome offer here. Ratings appear after the first order."
     },
     te: {
+      deliveryDate: "డెలివరీ తేదీ", tomorrow: "రేపు", morningSlot: "ఉదయం డెలివరీ, 6:30–7:30",
+      payment: "చెల్లింపు", upiSub: "Google Pay, PhonePe, Paytm", walletPay: "టిఫిన్‌బాక్స్ వాలెట్", balance: "బ్యాలెన్స్", lowBalance: "బ్యాలెన్స్ సరిపోదు",
+      advanceOnly: "ముందస్తు ఆర్డర్లు చెల్లింపు తర్వాతే నిర్ధారించబడతాయి.", freeCancel: "ఉచిత రద్దు గడువు",
+      cancelRule: "గడువులోగా రద్దు చేస్తే: వాలెట్‌కు పూర్తి వాపసు, లేదా ₹10 తగ్గించి UPI కి వాపసు.",
+      payConfirm: "చెల్లించి నిర్ధారించండి", prepTonight: "రాత్రి 8 తర్వాత విక్రేత తయారీ మొదలు", cancelOrder: "ఆర్డర్ రద్దు చేయండి",
+      cancelClosed: "ముందు రోజు రాత్రి 8 కి రద్దు గడువు ముగిసింది. విక్రేత మీ ఆర్డర్ తయారీ మొదలుపెట్టారు.",
+      refundWallet: "వాలెట్‌కు పూర్తి వాపసు", refundWalletSub: "మీ తర్వాతి ఆర్డర్‌కు వాడుకోండి.",
+      refundUpi: "UPI కి వాపసు", refundUpiSub: "₹10 రద్దు రుసుము తగ్గించబడుతుంది.", confirmCancel: "రద్దును నిర్ధారించండి",
+      keepOrder: "ఆర్డర్ ఉంచండి", cancelled: "ఆర్డర్ రద్దయింది", orderAgain: "మళ్ళీ ఆర్డర్ చేయండి", refunded: "వాపసు",
+      paidConfirmed: "చెల్లించారు · ఆర్డర్ నిర్ధారించబడింది", useWallet: "తర్వాతి ఆర్డర్‌కు వాడుకోండి", demoLate: "డెమో: రాత్రి 8 తర్వాత చూడండి", demoEarly: "డెమో: రాత్రి 8 ముందుకు",
       tagline: "మీ వంటింటి ఉదయపు తోడు",
       getStarted: "ప్రారంభించండి", mobile: "మొబైల్ నంబర్", sendOtp: "OTP పంపండి", enterOtp: "4 అంకెల OTP ఇవ్వండి",
-      verify: "నిర్ధారించి కొనసాగండి", referral: "రెఫరల్ కోడ్ (ఐచ్ఛికం)", welcomeTitle: "స్వాగత ఆఫర్", welcomeShort: "మొదటి ½ కేజీ పిండి ఉచితం", nextDelivery: "తర్వాతి డెలివరీ · రేపు", orderBy: "ఈ రాత్రి 9 లోపు ఆర్డర్ చేయండి",
+      verify: "నిర్ధారించి కొనసాగండి", referral: "రెఫరల్ కోడ్ (ఐచ్ఛికం)", welcomeTitle: "స్వాగత ఆఫర్", welcomeShort: "మొదటి ½ కేజీ పిండి ఉచితం", nextDelivery: "తర్వాతి డెలివరీ · రేపు", orderBy: "ఈ రాత్రి 8 లోపు ఆర్డర్ లేదా రద్దు",
       welcomeText: "మీ మొదటి ½ కేజీ పిండి ఉచితం. ఒక మొబైల్ నంబర్‌కు ఒక్కసారే.",
       fresh: "తాజా", orderNow: "ఆర్డర్ చేయండి", item: "వస్తువు", items: "వస్తువులు", seeAll: "అన్నీ చూడండి", add: "జోడించు",
       available: "అందుబాటులో ఉంది", preparing: "సిద్ధం అయ్యే సమయం", soldout: "అయిపోయింది", left: "మిగిలాయి",
@@ -94,7 +114,7 @@
     role: "customer", lang: "en", visitor: "new",
     screen: "splash", cart: {}, deliveryChoice: "together", repeat: true,
     sellerTab: "today", custTab: "home", mode: "live", ratings: { taste: 0, freshness: 0, delivery: 0 }, tags: {},
-    drops: {}
+    drops: {}, dateIdx: 0, pay: "upi", wallet: 0, order: null, cancelChoice: "wallet", late: false
   };
 
   const $ = (s, el = document) => el.querySelector(s);
@@ -150,6 +170,23 @@
   const cartCount = () => Object.values(state.cart).reduce((a, b) => a + b, 0);
   let toastTimer;
   function toast(msg) { const el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 2200); }
+
+
+  // ---------- Advance orders: dates and the 8 PM cut-off ----------
+  function dateOptions() {
+    const now = new Date(), first = now.getHours() >= 20 ? 2 : 1; // after 8 PM, tomorrow is closed
+    return [0, 1, 2, 3, 4, 5].map((i) => { const d = new Date(now); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + first + i); return d; });
+  }
+  const fmtDay = (d) => d.toLocaleDateString(state.lang === "te" ? "te-IN" : "en-IN", { weekday: "short", day: "numeric", month: "short" });
+  function cutoffFor(d) { const c = new Date(d); c.setDate(c.getDate() - 1); c.setHours(20, 0, 0, 0); return c; }
+  const fmtCutoff = (d) => `8:00 PM, ${fmtDay(cutoffFor(d))}`;
+  const canCancel = (o) => !state.late && new Date() < cutoffFor(o.date);
+  function cartTotal() {
+    const ids = Object.keys(state.cart).filter((k) => state.cart[k] > 0);
+    const sum = ids.reduce((a, id) => a + byId(id).price * state.cart[id], 0);
+    const welcome = state.visitor === "new" && state.cart.idli ? 30 : 0;
+    return { ids, sum, welcome, total: Math.max(0, sum - welcome + (ids.length ? 10 : 0)) };
+  }
 
   // ---------- Customer screens ----------
   function splash() {
@@ -220,47 +257,104 @@
     return `<button class="order-bar" data-go="cart"><span><b>${n}</b> ${n === 1 ? t("item") : t("items")} · ₹${sum}</span><span class="go">${t("orderNow")} →</span></button>`;
   }
   function cart() {
-    const ids = Object.keys(state.cart).filter((k) => state.cart[k] > 0);
+    const { ids, sum, welcome, total } = cartTotal();
     const hasPreparing = ids.some((id) => byId(id).status === "preparing");
-    const sum = ids.reduce((a, id) => a + byId(id).price * state.cart[id], 0);
-    const welcome = state.visitor === "new" && state.cart.idli ? 30 : 0;
+    const dates = dateOptions(); const date = dates[state.dateIdx] || dates[0];
+    const walletOk = state.wallet >= total && total > 0;
+    if (state.pay === "wallet" && !walletOk) state.pay = "upi";
     const rows = ids.map((id) => { const it = byId(id), n = nm(it);
       return `<div class="row"><div class="thumb">${art(it)}</div><div class="grow"><h4>${n[1]}${it.kind === "bowl" ? " " + n[0] : ""}</h4><div class="sub">${it.unit} · ₹${it.price}</div><div style="margin-top:6px">${statusTag(it)}</div></div>
         <div class="qty"><button data-dec="${id}" aria-label="Less">−</button><span>${state.cart[id]}</span><button data-inc="${id}" aria-label="More">+</button></div></div>`; }).join("");
     const coconut = byId("coconut");
+    const isTomorrow = (date - new Date(new Date().setHours(0, 0, 0, 0))) / 864e5 === 1;
     return `<div class="screen paper"><div class="topbar"><button class="back" data-go="home" aria-label="Back">←</button><div class="title">${t("yourOrder")}</div><span style="width:42px"></span></div>
       <div class="pad">
         ${ids.length ? `<div class="list">${rows}</div>` : `<p class="note" style="font-size:15px">${t("empty")}</p>`}
+        <div class="h">${t("deliveryDate")}</div>
+        <div class="date-row">${dates.map((d, i) => `<button class="date-chip ${i === state.dateIdx ? "on" : ""}" data-date="${i}"><small>${i === 0 && isTomorrow ? t("tomorrow") : d.toLocaleDateString(state.lang === "te" ? "te-IN" : "en-IN", { weekday: "short" })}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString(state.lang === "te" ? "te-IN" : "en-IN", { month: "short" })}</small></button>`).join("")}</div>
+        <p class="note" style="margin-top:8px">${t("morningSlot")}</p>
         ${hasPreparing ? `<div class="h">${t("delivery")}</div><div class="choice">
           <label class="${state.deliveryChoice === "together" ? "on" : ""}"><input type="radio" name="dc" value="together" ${state.deliveryChoice === "together" ? "checked" : ""}><span><b>${t("deliverTogether")} · ${coconut.ready}</b>${t("deliverTogetherSub")}</span></label>
           <label class="${state.deliveryChoice === "now" ? "on" : ""}"><input type="radio" name="dc" value="now" ${state.deliveryChoice === "now" ? "checked" : ""}><span><b>${t("sendNow")}</b>${t("sendNowSub")}</span></label></div>` : ""}
         <div class="h"></div>
         <div class="toggle"><span>${t("repeat")}</span><button class="switch ${state.repeat ? "on" : ""}" data-toggle-repeat aria-label="${t("repeat")}"></button></div>
+        <div class="h">${t("payment")}</div>
+        <div class="choice">
+          <label class="${state.pay === "upi" ? "on" : ""}"><input type="radio" name="pay" value="upi" ${state.pay === "upi" ? "checked" : ""}><span><b>UPI</b>${t("upiSub")}</span></label>
+          <label class="${state.pay === "wallet" ? "on" : ""} ${walletOk ? "" : "off"}"><input type="radio" name="pay" value="wallet" ${state.pay === "wallet" ? "checked" : ""} ${walletOk ? "" : "disabled"}><span><b>${t("walletPay")}</b>${t("balance")} ₹${state.wallet}${walletOk ? "" : ` · ${t("lowBalance")}`}</span></label>
+        </div>
         <div class="h"></div>
         <div class="summary"><div><span>${t("itemsTotal")}</span><span>₹${sum}</span></div>
           ${welcome ? `<div style="color:var(--green)"><span>${t("welcomeDiscount")} (½ kg)</span><span>−₹${welcome}</span></div>` : ""}
           <div><span>${t("deliveryFee")}</span><span>₹10</span></div>
-          <div class="total"><span>${t("total")}</span><span>₹${Math.max(0, sum - welcome + (ids.length ? 10 : 0))}</span></div></div>
+          <div class="total"><span>${t("total")}</span><span>₹${total}</span></div></div>
+        <div class="policy">
+          <b>${t("advanceOnly")}</b>
+          <div class="deadline">${t("freeCancel")} <strong>${fmtCutoff(date)}</strong></div>
+          <span>${t("cancelRule")}</span>
+        </div>
         <p class="note">${t("refundNote")}</p>
         <div style="height:70px"></div>
       </div></div>
-      <div class="sticky-cta"><button class="btn dark block" data-go="placed" ${ids.length ? "" : "disabled"}>${t("payUpi")}</button></div>`;
+      <div class="sticky-cta"><button class="btn dark block" data-pay ${ids.length ? "" : "disabled"}>${t("payConfirm")} · ₹${total}</button></div>`;
+  }
+  function sampleOrder() {
+    const d = dateOptions()[0];
+    return { id: "TB-2041", date: d, total: 130, pay: "upi", status: "active", hasPreparing: true };
   }
   function placed() {
-    const hasPreparing = Object.keys(state.cart).some((id) => state.cart[id] && byId(id).status === "preparing");
+    const o = state.order || (state.order = sampleOrder());
+    const coco = nm(byId("coconut"));
+    if (o.status === "cancelled") {
+      return `<div class="screen paper"><div class="topbar"><button class="back" data-go="home" aria-label="Back">←</button><div class="title">${t("cancelled")}</div><span style="width:42px"></span></div>
+        <div class="pad">
+          <div class="code-box cancelled-box" style="text-align:left"><div style="font-size:13px;font-weight:700">#${o.id} · Lakshmi Batters</div>
+            <div style="font-size:22px;font-weight:900;margin-top:4px">${t("cancelled")}</div>
+            <div style="font-size:14px;font-weight:600;margin-top:4px">${t("refunded")}: ₹${o.refund} → ${o.refundTo === "wallet" ? t("walletPay") : "UPI"}${o.refundTo === "upi" ? ` (₹${o.total} − ₹10)` : ""}</div></div>
+          <div class="h"></div>
+          ${o.refundTo === "wallet" ? `<div class="row"><div class="grow"><h4>${t("walletPay")}</h4><div class="sub">${t("useWallet")}</div></div><div class="wallet-amt">₹${state.wallet}</div></div><div class="h"></div>` : ""}
+          <button class="btn dark block" data-order-again>${t("orderAgain")}</button>
+        </div></div>${custNav()}`;
+    }
+    const open = canCancel(o);
     return `<div class="screen paper"><div class="topbar"><button class="back" data-go="home" aria-label="Back">←</button><div class="title">${t("orderPlaced")}</div><span style="width:42px"></span></div>
       <div class="pad">
-        <div class="code-box" style="text-align:left"><div style="font-size:13px;font-weight:700">#TB-2041 · Lakshmi Batters</div><div style="font-size:26px;font-weight:900;margin-top:4px">${hasPreparing && state.deliveryChoice === "together" ? "7:10 AM" : "6:40 AM"}</div><div style="font-size:13px;font-weight:600">Flat 304, Sai Residency, Benz Circle</div></div>
+        <div class="code-box" style="text-align:left"><div style="font-size:13px;font-weight:700">#${o.id} · Lakshmi Batters · ₹${o.total}</div>
+          <div style="font-size:24px;font-weight:900;margin-top:4px">${fmtDay(o.date)} · ${o.hasPreparing && state.deliveryChoice === "together" ? "7:10" : "6:40"} AM</div>
+          <div style="font-size:13px;font-weight:600">Flat 304, Sai Residency, Benz Circle</div></div>
         <div class="h"></div>
         <ol class="steps">
-          <li class="done"><b>${t("orderPlaced")}</b>${t("paid")}</li>
-          <li class="now"><b>${t("preparingStep")}</b>${hasPreparing ? `${nm(byId("coconut"))[1]} ${nm(byId("coconut"))[0]} · ${t("preparing")} 7:00` : ""}</li>
+          <li class="done"><b>${t("paidConfirmed")}</b>${o.pay === "wallet" ? t("walletPay") : "UPI"}</li>
+          <li class="${open ? "" : "now"}"><b>${t("preparingStep")}</b>${t("prepTonight")}${o.hasPreparing ? ` · ${coco[1]} ${coco[0]} ${t("preparing")} 7:00` : ""}</li>
           <li><b>${t("onTheWay")}</b></li>
           <li><b>${t("delivered")}</b></li>
         </ol>
-        ${hasPreparing ? `<button class="btn outline block" data-toast="WhatsApp alert set">${t("notify")}</button><div style="height:10px"></div>` : ""}
+        ${open
+          ? `<div class="policy"><div class="deadline">${t("freeCancel")} <strong>${fmtCutoff(o.date)}</strong></div><span>${t("cancelRule")}</span></div>
+             <button class="btn danger block" data-go="cancel">${t("cancelOrder")}</button>`
+          : `<div class="policy closed"><span>${t("cancelClosed")}</span></div>`}
+        <div style="height:10px"></div>
+        ${o.hasPreparing ? `<button class="btn outline block" data-toast="WhatsApp alert set">${t("notify")}</button><div style="height:10px"></div>` : ""}
         <button class="btn block" data-go="rate">${t("rateOrder")} (demo)</button>
+        <button class="demo-link" data-toggle-late>${state.late ? t("demoEarly") : t("demoLate")}</button>
       </div></div>${custNav()}`;
+  }
+  function cancelScreen() {
+    const o = state.order;
+    const opt = (v, title, sub, amt) => `<label class="${state.cancelChoice === v ? "on" : ""}"><input type="radio" name="cc" value="${v}" ${state.cancelChoice === v ? "checked" : ""}><span class="grow"><b>${title}</b>${sub}</span><span class="refund-amt">₹${amt}</span></label>`;
+    return `<div class="screen paper"><div class="topbar"><button class="back" data-go="placed" aria-label="Back">←</button><div class="title">${t("cancelOrder")}</div><span style="width:42px"></span></div>
+      <div class="pad">
+        <div class="row"><div class="grow"><h4>#${o.id} · ₹${o.total}</h4><div class="sub">${fmtDay(o.date)} · ${t("freeCancel")} ${fmtCutoff(o.date)}</div></div></div>
+        <div class="h"></div>
+        <div class="choice refund">
+          ${opt("wallet", t("refundWallet"), t("refundWalletSub"), o.total)}
+          ${opt("upi", t("refundUpi"), t("refundUpiSub"), Math.max(0, o.total - 10))}
+        </div>
+        <div class="h"></div>
+        <button class="btn danger-solid block" data-confirm-cancel>${t("confirmCancel")}</button>
+        <div style="height:10px"></div>
+        <button class="btn outline block" data-go="placed">${t("keepOrder")}</button>
+      </div></div>`;
   }
   function rate() {
     const r = (k, label) => `<div class="rate"><span>${label}</span><span class="starset">${[1, 2, 3, 4, 5].map((n) => `<button data-star="${k}:${n}" class="${state.ratings[k] >= n ? "on" : ""}" aria-label="${n}">★</button>`).join("")}</span></div>`;
@@ -299,6 +393,8 @@
     return `<div class="screen paper"><div class="topbar"><div class="title">${t("profile")}</div><span></span></div>
       <div class="pad">
         <div class="row"><div class="grow"><h4>Sridevi</h4><div class="sub">+91 98480 •••45 · Flat 304, Sai Residency</div></div></div>
+        <div class="h"></div>
+        <div class="row"><div class="grow"><h4>${t("walletPay")}</h4><div class="sub">${t("useWallet")}</div></div><div class="wallet-amt">₹${state.wallet}</div></div>
         <div class="h"></div>
         <div class="toggle"><span>${t("repeat")} · ${nm(ITEMS[0])[1]}</span><button class="switch ${state.repeat ? "on" : ""}" data-toggle-repeat aria-label="${t("repeat")}"></button></div>
         <div style="height:10px"></div>
@@ -380,7 +476,7 @@
     if (state.role === "seller") {
       html = { today: sellerToday, availability: sellerAvail, deliveries: sellerDeliveries, ratings: sellerRatings }[state.sellerTab]();
     } else {
-      html = { splash, login, home, cart, placed, rate, refer: referScreen, profile }[state.screen]();
+      html = { splash, login, home, cart, placed, cancel: cancelScreen, rate, refer: referScreen, profile }[state.screen]();
     }
     app.innerHTML = html;
     $("#toast").classList.remove("show");
@@ -411,7 +507,7 @@
     const d = el.dataset;
     if (d.role) { state.role = d.role; mark("#seg-role", el); render(); return; }
     if (d.lang) { state.lang = d.lang; mark("#seg-lang", el); render(); return; }
-    if (d.visitor) { state.visitor = d.visitor; mark("#seg-visitor", el); if (state.screen === "splash" || state.screen === "login") state.screen = "home"; render(); return; }
+    if (d.visitor) { state.visitor = d.visitor; if (d.visitor === "returning" && !state.wallet) state.wallet = 200; mark("#seg-visitor", el); if (state.screen === "splash" || state.screen === "login") state.screen = "home"; render(); return; }
     if (d.add) {
       const it = byId(d.add);
       state.cart[d.add] = (state.cart[d.add] || 0) + 1;
@@ -431,6 +527,22 @@
     if (d.mode) { state.mode = d.mode; render(); return; }
     if (d.set) { const [id, s] = d.set.split(":"); const it = byId(id); it.status = s; if (s === "preparing" && !it.ready) it.ready = "7:00"; render(); return; }
     if (d.plus) { const [id, m] = d.plus.split(":"); const it = byId(id); const now = new Date(); now.setMinutes(now.getMinutes() + +m); it.ready = `${now.getHours() % 12 || 12}:${String(now.getMinutes()).padStart(2, "0")}`; render(); toast(`${t("preparing")} ${it.ready}`); return; }
+    if (d.date !== undefined) { state.dateIdx = +d.date; render(); return; }
+    if (d.pay !== undefined) {
+      const { ids, total } = cartTotal(); if (!ids.length) return;
+      const date = dateOptions()[state.dateIdx] || dateOptions()[0];
+      if (state.pay === "wallet") state.wallet -= total;
+      state.order = { id: "TB-" + (2041 + Math.floor(Math.random() * 900)), date, total, pay: state.pay, status: "active", hasPreparing: ids.some((id) => byId(id).status === "preparing") };
+      state.cart = {}; state.screen = "placed"; state.custTab = "orders"; render(); toast(t("paidConfirmed")); return;
+    }
+    if (d.confirmCancel !== undefined) {
+      const o = state.order; if (!o || !canCancel(o)) { state.screen = "placed"; render(); return; }
+      o.status = "cancelled"; o.refundTo = state.cancelChoice; o.refund = state.cancelChoice === "wallet" ? o.total : Math.max(0, o.total - 10);
+      if (o.refundTo === "wallet") state.wallet += o.refund;
+      state.screen = "placed"; render(); toast(`${t("refunded")} ₹${o.refund}`); return;
+    }
+    if (d.orderAgain !== undefined) { state.order = null; state.screen = "home"; state.custTab = "home"; render(); return; }
+    if (d.toggleLate !== undefined) { state.late = !state.late; render(); return; }
     if (d.drop) { state.drops[d.drop] = !state.drops[d.drop]; render(); return; }
     if (d.toast) { toast(d.toast); return; }
     if (d.tab) state.custTab = d.tab;
@@ -438,6 +550,8 @@
   });
   document.addEventListener("change", (e) => {
     if (e.target.name === "dc") { state.deliveryChoice = e.target.value; render(); }
+    if (e.target.name === "pay") { state.pay = e.target.value; render(); }
+    if (e.target.name === "cc") { state.cancelChoice = e.target.value; render(); }
   });
   function mark(sel, btn) { document.querySelectorAll(sel + " button").forEach((b) => b.classList.toggle("on", b === btn)); }
 
