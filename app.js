@@ -188,6 +188,16 @@
     return { ids, sum, welcome, total: Math.max(0, sum - welcome + (ids.length ? 10 : 0)) };
   }
 
+
+  // Shrink the home screen step by step until hero + add-ons carousel fit without scrolling
+  function fitHome() {
+    const sc = document.getElementById("home-screen"); if (!sc) return;
+    for (let i = 1; i <= 5; i++) sc.classList.remove("fit-" + i);
+    for (let i = 1; i <= 5 && sc.scrollHeight - sc.clientHeight > 1; i++) sc.classList.add("fit-" + i);
+  }
+  window.addEventListener("resize", () => requestAnimationFrame(fitHome));
+  if (document.fonts) document.fonts.ready.then(fitHome);
+
   // ---------- Customer screens ----------
   function splash() {
     return `<div class="splash paper">
@@ -481,7 +491,7 @@
     app.innerHTML = html;
     $("#toast").classList.remove("show");
     document.querySelectorAll("#seg-visitor").forEach((el) => (el.style.display = state.role === "customer" ? "" : "none"));
-    setupCarousel();
+    setupCarousel(); fitHome();
   }
   function setupCarousel() {
     clearInterval(carouselTimer);

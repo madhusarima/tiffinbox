@@ -355,3 +355,21 @@ body.lang-te #home-screen .big { font-size: clamp(21px, 3.6cqh, 32px); }
 .cancelled-box { background: #EFEAE6; }
 .wallet-amt { font-size: 22px; font-weight: 900; color: var(--green); }
 .demo-link { display: block; margin: 14px auto 0; border: 0; background: none; font-size: 12px; font-weight: 700; color: var(--brown-soft); text-decoration: underline; }
+
+/* ---------- Guaranteed fit: the home screen never needs a swipe up ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@supports (height: 100dvh) { html, body { height: 100dvh; } }
+#home-screen.fit-1 .morning { display: none; }
+#home-screen.fit-2 .card p, #home-screen.fit-2 .dots { display: none; }
+#home-screen.fit-2 .wave-section { padding-bottom: 72px; }
+#home-screen.fit-3 { --art: clamp(80px, 15cqh, 140px); --card-art: clamp(64px, 11cqh, 104px); }
+#home-screen.fit-3 .hero-text { padding-top: 4px; }
+#home-screen.fit-3 .price-badge s { display: none; }
+#home-screen.fit-3 .wave-section { padding-top: 10px; margin-top: 4px; }
+#home-screen.fit-4 { --art: 72px; --card-art: 58px; }
+#home-screen.fit-4 .big { font-size: 22px; }
+body.lang-te #home-screen.fit-4 .big { font-size: 19px; }
+#home-screen.fit-4 .strip { margin-top: 4px; padding: 5px 10px; font-size: 11.5px; }
+#home-screen.fit-4 .section-head { margin-bottom: 0; }
+#home-screen.fit-5 .strip { display: none; }
+#home-screen.fit-5 .topbar { padding-top: 4px; padding-bottom: 4px; }
