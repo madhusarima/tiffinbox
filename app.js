@@ -8,7 +8,7 @@
     en: {
       tagline: "Your kitchen's morning partner",
       getStarted: "Get started", mobile: "Mobile number", sendOtp: "Send OTP", enterOtp: "Enter the 4-digit OTP",
-      verify: "Verify & continue", referral: "Referral code (optional)", welcomeTitle: "Welcome offer", welcomeShort: "first ½ kg batter free",
+      verify: "Verify & continue", referral: "Referral code (optional)", welcomeTitle: "Welcome offer", welcomeShort: "first ½ kg batter free", nextDelivery: "Next delivery · tomorrow", orderBy: "Order by 9 PM tonight",
       welcomeText: "Your first ½ kg batter is free. Valid once per mobile number.",
       fresh: "Fresh", orderNow: "Order now", item: "item", items: "items", seeAll: "See all items", add: "Add",
       available: "Available", preparing: "Ready by", soldout: "Sold out", left: "left",
@@ -39,7 +39,7 @@
     te: {
       tagline: "మీ వంటింటి ఉదయపు తోడు",
       getStarted: "ప్రారంభించండి", mobile: "మొబైల్ నంబర్", sendOtp: "OTP పంపండి", enterOtp: "4 అంకెల OTP ఇవ్వండి",
-      verify: "నిర్ధారించి కొనసాగండి", referral: "రెఫరల్ కోడ్ (ఐచ్ఛికం)", welcomeTitle: "స్వాగత ఆఫర్", welcomeShort: "మొదటి ½ కేజీ పిండి ఉచితం",
+      verify: "నిర్ధారించి కొనసాగండి", referral: "రెఫరల్ కోడ్ (ఐచ్ఛికం)", welcomeTitle: "స్వాగత ఆఫర్", welcomeShort: "మొదటి ½ కేజీ పిండి ఉచితం", nextDelivery: "తర్వాతి డెలివరీ · రేపు", orderBy: "ఈ రాత్రి 9 లోపు ఆర్డర్ చేయండి",
       welcomeText: "మీ మొదటి ½ కేజీ పిండి ఉచితం. ఒక మొబైల్ నంబర్‌కు ఒక్కసారే.",
       fresh: "తాజా", orderNow: "ఆర్డర్ చేయండి", item: "వస్తువు", items: "వస్తువులు", seeAll: "అన్నీ చూడండి", add: "జోడించు",
       available: "అందుబాటులో ఉంది", preparing: "సిద్ధం అయ్యే సమయం", soldout: "అయిపోయింది", left: "మిగిలాయి",
@@ -201,11 +201,17 @@
         ${cartCount() ? orderBar() : trust}
       </section>
       <section class="wave-section" id="addons">
-        <div class="section-head"><h2>${t("addOns")}</h2><span>${t("swipe")} →</span></div>
-        <div class="carousel" id="carousel">${cards}</div>
-        <div class="dots" id="dots">${ITEMS.slice(1).map((_, i) => `<i class="${i === 0 ? "on" : ""}"></i>`).join("")}</div>
+        <div class="shelf">
+          <div class="section-head"><h2>${t("addOns")}</h2><span>${t("swipe")} →</span></div>
+          <div class="carousel" id="carousel">${cards}</div>
+          <div class="dots" id="dots">${ITEMS.slice(1).map((_, i) => `<i class="${i === 0 ? "on" : ""}"></i>`).join("")}</div>
+        </div>
+        <div class="morning">
+          <span class="clock">${icons.availability}</span>
+          <div class="grow"><b>${t("nextDelivery")}</b><span>${t("orderBy")}</span></div>
+          <span class="slot">6:30–7:00<small>AM</small></span>
+        </div>
       </section>
-      <div style="height:10px"></div>
     </div>${custNav()}`;
   }
   function orderBar() {
