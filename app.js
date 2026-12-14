@@ -8,9 +8,9 @@
     en: {
       tagline: "Your kitchen's morning partner",
       getStarted: "Get started", mobile: "Mobile number", sendOtp: "Send OTP", enterOtp: "Enter the 4-digit OTP",
-      verify: "Verify & continue", referral: "Referral code (optional)", welcomeTitle: "Welcome offer",
+      verify: "Verify & continue", referral: "Referral code (optional)", welcomeTitle: "Welcome offer", welcomeShort: "first ½ kg batter free",
       welcomeText: "Your first ½ kg batter is free. Valid once per mobile number.",
-      fresh: "Fresh", orderNow: "Order now", seeAll: "See all items", add: "Add",
+      fresh: "Fresh", orderNow: "Order now", item: "item", items: "items", seeAll: "See all items", add: "Add",
       available: "Available", preparing: "Ready by", soldout: "Sold out", left: "left",
       addOns: "Chutneys, podis & more", swipe: "Swipe",
       price: "PRICE", home: "Home", orders: "Orders", refer: "Refer", profile: "Profile",
@@ -39,9 +39,9 @@
     te: {
       tagline: "మీ వంటింటి ఉదయపు తోడు",
       getStarted: "ప్రారంభించండి", mobile: "మొబైల్ నంబర్", sendOtp: "OTP పంపండి", enterOtp: "4 అంకెల OTP ఇవ్వండి",
-      verify: "నిర్ధారించి కొనసాగండి", referral: "రెఫరల్ కోడ్ (ఐచ్ఛికం)", welcomeTitle: "స్వాగత ఆఫర్",
+      verify: "నిర్ధారించి కొనసాగండి", referral: "రెఫరల్ కోడ్ (ఐచ్ఛికం)", welcomeTitle: "స్వాగత ఆఫర్", welcomeShort: "మొదటి ½ కేజీ పిండి ఉచితం",
       welcomeText: "మీ మొదటి ½ కేజీ పిండి ఉచితం. ఒక మొబైల్ నంబర్‌కు ఒక్కసారే.",
-      fresh: "తాజా", orderNow: "ఆర్డర్ చేయండి", seeAll: "అన్నీ చూడండి", add: "జోడించు",
+      fresh: "తాజా", orderNow: "ఆర్డర్ చేయండి", item: "వస్తువు", items: "వస్తువులు", seeAll: "అన్నీ చూడండి", add: "జోడించు",
       available: "అందుబాటులో ఉంది", preparing: "సిద్ధం అయ్యే సమయం", soldout: "అయిపోయింది", left: "మిగిలాయి",
       addOns: "చట్నీలు, పొడులు ఇంకా", swipe: "జరపండి",
       price: "ధర", home: "హోమ్", orders: "ఆర్డర్లు", refer: "రెఫర్", profile: "ప్రొఫైల్",
@@ -176,9 +176,8 @@
     const hero = ITEMS[0], n = nm(hero);
     const returning = state.visitor === "returning";
     const trust = returning
-      ? `<div class="rating-line"><span class="stars">★★★★★</span> 4.6 <span style="font-weight:500;text-decoration:underline">124 ratings</span></div>
-         <div class="info-card"><b>SRIDEVI, BENZ CIRCLE</b>Soft idlis every morning, and the ginger pachadi tastes just like home.</div>`
-      : `<div class="info-card offer-card"><div class="gift">½</div><div><b>${t("welcomeTitle")}</b>${t("welcomeText")}</div></div>`;
+      ? `<div class="strip review"><span class="stars">★★★★★</span><b>4.6</b><span>124 ratings · “Soft idlis every morning”</span></div>`
+      : `<div class="strip offer"><span class="gift">½</span><span><b>${t("welcomeTitle")}:</b> ${t("welcomeShort")}</span></div>`;
     const cards = ITEMS.slice(1).map((it, i) => {
       const nn = nm(it);
       return `<article class="card ${i === 0 ? "feature" : ""}">
@@ -194,20 +193,25 @@
         <button class="icon-btn" data-go="cart" aria-label="Cart">${icons.cart}${cartCount() ? `<span class="badge">${cartCount()}</span>` : ""}</button></div>
       <section class="hero">
         <div class="price-badge"><div><small>${t("price")}</small><strong>₹${hero.price}/-</strong><s>₹${hero.mrp}</s></div></div>
-        <div class="hero-art">${art(hero, true)}</div>
-        <div class="hero-text"><div class="script">${t("fresh")}</div><div class="big">${n[1].replace(" ", "<br>")}</div></div>
-        <div style="font-size:13px;font-weight:700;margin-top:-4px">${hero.unit} · ${statusTag(hero)}</div>
-        ${trust}
-        ${returning ? "" : `<p class="note" style="margin-bottom:0">${t("newVisitorNote")}</p>`}
-        <div class="btn-row"><button class="btn" data-add="idli" data-then="cart">${t("orderNow")}</button><button class="btn outline" data-scroll="addons">${t("seeAll")}</button></div>
+        <div class="hero-grid">
+          <div class="hero-art">${art(hero, true)}</div>
+          <div class="hero-text"><div class="script">${t("fresh")}</div><div class="big">${n[1].replace(" ", "<br>")}</div>
+            <div class="hero-meta">${hero.unit} ${statusTag(hero)}<button class="add hero-add" data-add="idli">${t("add")}${state.cart.idli ? ` · ${state.cart.idli}` : ""}</button></div></div>
+        </div>
+        ${cartCount() ? orderBar() : trust}
       </section>
       <section class="wave-section" id="addons">
         <div class="section-head"><h2>${t("addOns")}</h2><span>${t("swipe")} →</span></div>
         <div class="carousel" id="carousel">${cards}</div>
         <div class="dots" id="dots">${ITEMS.slice(1).map((_, i) => `<i class="${i === 0 ? "on" : ""}"></i>`).join("")}</div>
       </section>
-      <div style="height:30px"></div>
+      <div style="height:10px"></div>
     </div>${custNav()}`;
+  }
+  function orderBar() {
+    const n = cartCount(); if (!n) return "";
+    const sum = Object.keys(state.cart).reduce((a, id) => a + byId(id).price * state.cart[id], 0);
+    return `<button class="order-bar" data-go="cart"><span><b>${n}</b> ${n === 1 ? t("item") : t("items")} · ₹${sum}</span><span class="go">${t("orderNow")} →</span></button>`;
   }
   function cart() {
     const ids = Object.keys(state.cart).filter((k) => state.cart[k] > 0);
