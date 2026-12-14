@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TiffinBox — Your kitchen's morning partner (clickable design)</title>
+  <meta name="description" content="Clickable design prototype of TiffinBox: batter, chutney and podi ordering for Vijayawada.">
+  <meta name="theme-color" content="#DEA14B">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@500;600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Demo controls: not part of the real app -->
+  <div class="demo-bar" role="toolbar" aria-label="Demo controls">
+    <span class="demo-label">Demo</span>
+    <div class="seg" id="seg-role">
+      <button data-role="customer" class="on">Customer</button>
+      <button data-role="seller">Seller</button>
+    </div>
+    <div class="seg" id="seg-lang">
+      <button data-lang="en" class="on">EN</button>
+      <button data-lang="te">తెలుగు</button>
+    </div>
+    <div class="seg" id="seg-visitor">
+      <button data-visitor="new" class="on">New</button>
+      <button data-visitor="returning">Returning</button>
+    </div>
+  </div>
+
+  <div class="phone">
+    <div class="app" id="app">
+      <!-- Screens are rendered by app.js -->
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
