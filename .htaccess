@@ -1,0 +1,5 @@
+# Hide Git metadata and repo docs from visitors
+RedirectMatch 404 /\.git
+RedirectMatch 404 /README\.md$
+
+DirectoryIndex index.html
