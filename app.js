@@ -133,6 +133,8 @@
     return s;
   }
   function art(it, big) {
+    // Realistic jar pictures (design/render_jars.py) for every product
+    if (!big) return `<img class="jar" src="img/items/${it.id}.webp" alt="" loading="lazy" width="600" height="600">`;
     const deco = big ? leaf(30, 40, -30) + leaf(44, 30, 20) + chilli(170, 170, 35) + chilli(30, 160, -50) + dal(160, 40) + dal(168, 48) + dal(152, 52) + leaf(176, 120, 70)
                      : leaf(26, 46, -30) + chilli(172, 150, 30) + dal(170, 46) + dal(162, 54);
     let core;
@@ -204,7 +206,7 @@
       <div class="logo">${logoSvg(56)}</div>
       <h1>TiffinBox</h1>
       <div class="tagline">${t("tagline")}</div>
-      <div class="art">${art(ITEMS[0], true)}</div>
+      <div class="art"><img class="tray" src="img/batter-tray.webp" alt="Batter, chutney and podi jars" width="900" height="514"></div>
       <button class="btn dark block" data-go="login">${t("getStarted")}</button>
     </div>`;
   }
@@ -240,10 +242,13 @@
         <button class="icon-btn" data-go="cart" aria-label="Cart">${icons.cart}${cartCount() ? `<span class="badge">${cartCount()}</span>` : ""}</button></div>
       <section class="hero">
         <div class="price-badge"><div><small>${t("price")}</small><strong>₹${hero.price}/-</strong><s>₹${hero.mrp}</s></div></div>
-        <div class="hero-grid">
-          <div class="hero-art">${art(hero, true)}</div>
-          <div class="hero-text"><div class="script">${t("fresh")}</div><div class="big">${n[1].replace(" ", "<br>")}</div>
-            <div class="hero-meta">${hero.unit} ${statusTag(hero)}<button class="add hero-add" data-add="idli">${t("add")}${state.cart.idli ? ` · ${state.cart.idli}` : ""}</button></div></div>
+        <div class="hero-card">
+          <picture class="hero-photo"><source srcset="img/batter-tray.webp" type="image/webp"><img src="img/batter-tray.jpg" alt="Batter, chutney and podi jars on a wooden tray" width="900" height="514"></picture>
+          <div class="hero-row">
+            <div class="hero-text"><div class="script">${t("fresh")}</div><div class="big">${n[1]}</div>
+              <div class="hero-meta">${hero.unit} ${statusTag(hero)}</div></div>
+            <button class="add hero-add" data-add="idli">${t("add")}${state.cart.idli ? ` · ${state.cart.idli}` : ""}</button>
+          </div>
         </div>
         ${cartCount() ? orderBar() : trust}
       </section>
